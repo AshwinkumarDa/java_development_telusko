@@ -23,25 +23,27 @@ public class PostController {
 
     @Hidden
     @RequestMapping(value = "/")
+    @CrossOrigin
     public void redirect(HttpServletResponse response) throws IOException {
         response.sendRedirect("/swagger-ui.html");
     }
 
     @GetMapping("/allPosts")
+    @CrossOrigin
     public List<Post> getAllPosts() {
         return repo.findAll();
     }
 
     @GetMapping("/posts/{text}")
+    @CrossOrigin
     public List<Post> search(@PathVariable String text) {
         return searchRepo.findByText(text);
     }
 
 
     @PostMapping("/post")
+    @CrossOrigin
     public Post addPost(@RequestBody Post post) {
         return repo.save(post);
     }
-
-
 }

@@ -1,0 +1,64 @@
+<svg class="light" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650.5 646" width="650.5" height="646" id="md07425__root" data-diagram-type="ascii">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-group .m-shape{fill:var(--m-group-fill);stroke:var(--m-group-stroke);stroke-width:1px}.mercat .m-group .m-label{fill:var(--m-group-text)}.mercat .m-note .m-shape{fill:var(--m-note-fill);stroke:var(--m-note-stroke);stroke-width:1px}.mercat .m-note .m-label{fill:var(--m-note-text)}.mercat .t-heading{font-size:14px;font-weight:600}.mercat .t-label{font-size:13px;font-weight:500}</style>
+  <style data-mercat-style="theme-light">#md07425__root{--m-text:#1f1f1f;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-group-fill:#f8f9fa;--m-group-stroke:#747775;--m-group-text:#1f1f1f;--m-note-fill:#fef9e7;--m-note-stroke:#f39c12;--m-note-text:#1f1f1f}</style>
+  <style data-mercat-style="theme-dark">#md07425__root.dark{--m-text:#e3e3e3;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-group-fill:#2d2e30;--m-group-stroke:#8e918f;--m-group-text:#e3e3e3;--m-note-fill:#69550d;--m-note-stroke:#f39c12;--m-note-text:#e3e3e3}</style>
+  <style data-mercat-style="type">#md07425__root .outer-box{fill:var(--m-text);stroke:var(--m-node-stroke);stroke-width:1.75px;fill-opacity:0.06}#md07425__root .header-text{fill:var(--m-text);font-size:14px;font-weight:600;white-space:pre}#md07425__root .arrow-line,#md07425__root .bus-line{fill:none;stroke:var(--m-line);stroke-width:1.5px;stroke-linecap:round;stroke-linejoin:round}#md07425__root .annotation-text{fill:var(--m-text);font-size:12px;font-weight:500;white-space:pre}</style>
+  <style data-mercat-style="diagram">#md07425__root text{font-family:Google Sans Mono, Roboto Mono, monospace}</style>
+  <g class="mercat mercat-ascii">
+    <defs>
+      <marker id="md07425__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g class="m-node shape outer cluster" id="md07425__node__n0" data-role="step">
+      <rect x="15" y="15" width="620.5" height="66" class="m-shape outer-box"/>
+      <text x="321" y="48" class="m-label t-heading header-text" text-anchor="middle">DOCKER CLIENT (CLI: docker build / pull / run)</text>
+    </g>
+    <g class="m-group shape outer cluster" id="md07425__group__g1" data-role="group">
+      <rect x="15" y="125" width="620.5" height="506" class="m-shape outer-box"/>
+      <text x="321" y="147" class="m-label t-heading header-text" text-anchor="middle">DOCKER HOST</text>
+      <text x="321" y="279" class="m-label t-heading header-text" text-anchor="middle">gRPC</text>
+      <text x="321" y="411" class="m-label t-heading header-text" text-anchor="middle">OCI Runtime Spec</text>
+    </g>
+    <g class="m-node shape outer cluster" id="md07425__node__n2" data-role="step">
+      <rect x="40.5" y="169" width="569.5" height="88" class="m-shape outer-box"/>
+      <text x="321" y="202" class="m-label t-heading header-text" text-anchor="middle">dockerd (Docker Daemon)</text>
+      <text x="321" y="224" class="m-label t-heading header-text" text-anchor="middle">- Manages images, networks, storage volumes, &amp; build requests</text>
+    </g>
+    <g class="m-node shape outer cluster" id="md07425__node__n3" data-role="step">
+      <rect x="40.5" y="301" width="569.5" height="88" class="m-shape outer-box"/>
+      <text x="321" y="334" class="m-label t-heading header-text" text-anchor="middle">containerd (High-Level Container Runtime)</text>
+      <text x="321" y="356" class="m-label t-heading header-text" text-anchor="middle">- Pulls images, manages container lifecycle &amp; snapshots</text>
+    </g>
+    <g class="m-node shape outer cluster" id="md07425__node__n4" data-role="step">
+      <rect x="40.5" y="433" width="569.5" height="88" class="m-shape outer-box"/>
+      <text x="321" y="466" class="m-label t-heading header-text" text-anchor="middle">runc (Low-Level OCI Runtime)</text>
+      <text x="321" y="488" class="m-label t-heading header-text" text-anchor="middle">- Interacts with Linux Kernel to spawn isolated processes</text>
+    </g>
+    <g class="m-node shape outer cluster" id="md07425__node__n5" data-role="step">
+      <rect x="40.5" y="543" width="569.5" height="66" class="m-shape outer-box"/>
+      <text x="321" y="576" class="m-label t-heading header-text" text-anchor="middle">HOST LINUX KERNEL (Namespaces, Cgroups, UnionFS / Overlay2)</text>
+    </g>
+    <g class="m-edge" id="md07425__edge__n0__n2__0" data-role="connector">
+      <line x1="325.25" y1="81" x2="325.25" y2="123.65" class="m-path arrow-line" marker-end="url(#md07425__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="md07425__edge__n2__pt__0" data-role="connector">
+      <line x1="325.25" y1="257" x2="325.25" y2="270.7" class="m-path arrow-line"/>
+    </g>
+    <g class="m-edge" id="md07425__edge__pt__n3__0" data-role="connector">
+      <line x1="325.25" y1="287.3" x2="325.25" y2="299.65" class="m-path arrow-line" marker-end="url(#md07425__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="md07425__edge__n3__pt__0" data-role="connector">
+      <line x1="325.25" y1="389" x2="325.25" y2="402.7" class="m-path arrow-line"/>
+    </g>
+    <g class="m-edge" id="md07425__edge__pt__n4__0" data-role="connector">
+      <line x1="325.25" y1="419.3" x2="325.25" y2="431.65" class="m-path arrow-line" marker-end="url(#md07425__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="md07425__edge__n4__n5__0" data-role="connector">
+      <line x1="325.25" y1="521" x2="325.25" y2="543" class="m-path bus-line"/>
+    </g>
+    <g class="m-node m-note" id="md07425__note__a0" data-role="annotation">
+      <text x="338" y="92" class="m-label t-label annotation-text" text-anchor="start">REST API (UNIX Socket / TCP)</text>
+    </g>
+  </g>
+</svg>

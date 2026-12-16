@@ -1,0 +1,32 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      DOCKER_DB_PG_URL_TELUSKO: ${DOCKER_DB_PG_URL_TELUSKO}
+      DB_PG_USER_TELUSKO: ${DB_PG_USER_TELUSKO}
+      DB_PG_PASSWORD_TELUSKO: ${DB_PG_PASSWORD_TELUSKO}
+
+    networks:
+      - s-network
+
+  postgres:
+    image: postgres:latest
+    environment:
+      POSTGRES_DB: db_telusko
+      POSTGRES_USER: ${DB_PG_USER_TELUSKO}
+      POSTGRES_PASSWORD: ${DB_PG_PASSWORD_TELUSKO}
+    ports:
+      - "5432:5432"
+    networks:
+      - s-network
+    volumes:
+      - postgres-s-data:/var/lib/postgresql
+
+networks:
+  s-network:
+    driver: bridge
+
+volumes:
+  postgres-s-data:

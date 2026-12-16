@@ -1,0 +1,7 @@
+"use strict";loaded_g_0(function(_){var window=this;
+_.v("Ghf6pc");
+var qak=class extends _.Du{constructor(a){super(a.ka,{la:new Set([1,2,3])});this.response=a}ba(){var a=this.fa.YmlGk,b=a===void 0?!1:a,c=_.Au(this,0,"span");this.Aa(function(){b&&c.value&&window.google&&google.x(null,()=>{window.requestAnimationFrame(()=>{var d=c.value;if(d){var e=google.kEI;let f=window.scrollY||0,g=new Map([["t","fld"],["fld",Math.floor(d.getBoundingClientRect().bottom+f)]]);a:{for(d=d.parentElement;d;d=d.parentElement)if(d.dataset.subtree?.split(",")?.includes("mfc"))break a;d=
+null}d&&g.set("cf",Math.floor(d.getBoundingClientRect().bottom+f));_.wPb({appName:"async",eventId:e,WJb:g})}})})})}aa(){return super.aa()}da(){return pak}};qak.prototype.$wa$p2ggSe=function(){return this.da};qak.prototype.$wa$QyQmSc=function(){return this.aa};qak.prototype.$wa$kXCA5e=function(){return this.ba};var pak=["YmlGk"];_.qu(_.df("Ghf6pc#gpYLL","Ghf6pc",[_.nv]),qak);
+_.H();
+});
+// Google Inc.
