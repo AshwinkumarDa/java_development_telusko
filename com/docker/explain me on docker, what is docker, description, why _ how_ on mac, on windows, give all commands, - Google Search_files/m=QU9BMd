@@ -1,8 +1,0 @@
-loaded_h_0((function(_){var window=this;
-_.w("QU9BMd");
-var TLE=class{constructor(a){this.state=a}getId(){return this.state.id}getPushId(){return this.state.pushId}getUrl(){return this.state.url}getUserData(){return this.state.userData}};
-_.Bg(_.Y8a,class extends _.Nr{static Sa(){return{service:{history:_.$sb}}}constructor(a){super();this.history=a.service.history;this.Ex=document.body;this.ka=new Map;this.history.addListener((b,c,d)=>{if(d.tga)for(let e of d.tga)if(this.ka.has(e.id)){let f=this.ka.get(e.id);f&&_.Pe(()=>{f(e.oNa)});this.ka.delete(e.id)}d.userInitiated&&this.Ex.dispatchEvent(new CustomEvent("FWkcec"))})}pushAsync(a,b,c,d){a=d?this.history.oa(a,b):this.history.pushAsync(a,b);return Promise.resolve(a.then(e=>{c&&this.ka.set(e.id,
-c);return e.id}))}pop(a,b){a=b?this.history.Aa(a):this.history.pop(a);return Promise.resolve(a.then(c=>c?new TLE(c):null))}getState(){var a=this.history.getState();return a?new TLE(a):null}getCurrentUrl(){return this.history.getCurrentUrl()}getEventTarget(){return this.Ex}navigate(a,b){a=this.history.navigate(a,b).committed;return Promise.resolve(a.then(c=>new TLE(c)))}});
-_.x();
-}));
-// Google Inc.

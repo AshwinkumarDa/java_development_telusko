@@ -1,9 +1,0 @@
-loaded_h_0((function(_){var window=this;
-_.cis=class extends _.m{constructor(a){super(a)}ka(){return _.p(this,_.PD,1)}};_.cis.prototype.Ua="pwtiR";
-_.w("X1kBmd");
-var XLE=_.Ub(_.cis,[0,_.ynd]);
-_.Bg(_.t9a,class extends _.Nr{static Sa(){return{service:{Pi:_.hK}}}constructor(a){super();this.Pi=a.service.Pi}prefetch(a){return this.Pi.prefetch(a)}showViewerLite(a){var b=a.getClickTimestamp?.(),c=a.getViewerType(),d=a.getModalityOverride?(0,_.o6d)(a.getModalityOverride()):void 0,e=a.getEntrypoint(),f=a.getInteractionVed();{let h=a.getInteractionContext?.(),k=a.getInteractionUserAction?.();if(h!==void 0||k!==void 0){var g=new _.xq;h!==void 0&&_.wq(g,h);k!==void 0&&_.QYa(g,k)}else g=void 0}a={e4:b,
-viewerType:c,modalityOverride:d,entrypoint:e,interactionVed:f,oz:g,Aza:a.getReplaceContainingViewer(),contentPluginType:a.getContentPluginType(),gaa:a.getSerializedPluginData(),nEb:!!a.getUseDomSwipeGroup?.(),lS:a.getSerializedCloseConfig?(0,_.i6d)(a.getSerializedCloseConfig()):void 0,contentId:a.getContentId?.(),I1:a.getDisableEntrypointMorph?.(),shellStyleClass:a.getShellStyleClass?.(),ariaLabel:a.getAriaLabel?.(),lH:a.getSerializedSwipeConfig?XLE(a.getSerializedSwipeConfig()):void 0};return this.Pi.showViewerLite(a)}});
-_.x();
-}));
-// Google Inc.
