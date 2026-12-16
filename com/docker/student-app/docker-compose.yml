@@ -1,3 +1,5 @@
+# • docker-compose.yml: A YAML configuration file used to orchestrate multi-container applications. Instead of manually running long docker run commands and linking networks between your Java app and external services (like PostgreSQL or Redis), Compose spins up, connects, and manages the entire stack with a single command (docker compose up).
+
 services:
   app:
     build: .
