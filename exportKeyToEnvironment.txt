@@ -1,0 +1,6 @@
+echo 'export KEY_NAME="your_value"' >> ~/.zshrc
+
+
+echo 'export AWS_DB_URL_TELUSKO="db-course.clkyy428oxo2.ap-south-1.rds.amazonaws.com:3306/telusko_db"' >> ~/.zshrc
+echo 'export AWS_DB_USER_TELUSKO="admin"' >> ~/.zshrc
+echo 'export AWS_DB_PASSWORD_TELUSKO="WpcAsj235eHnh8L"' >> ~/.zshrc
