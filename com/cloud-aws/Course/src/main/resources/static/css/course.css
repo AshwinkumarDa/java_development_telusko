@@ -1,0 +1,244 @@
+:root {
+    color-scheme: light;
+    font-family: "Avenir Next", "Segoe UI", sans-serif;
+    color: #23354d;
+    background: #e8f2ff;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    --blue: #2871dc;
+    --blue-deep: #214bb1;
+    --green: #39b779;
+    --ink: #26364b;
+    --muted: #748296;
+    --line: #dce5ef;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    padding: 48px 24px;
+    background: linear-gradient(135deg, #e1edfc 0%, #edf5ff 55%, #e5f0ff 100%);
+}
+
+.panel {
+    margin: 0 auto;
+    border: 1px solid rgba(201, 216, 233, 0.8);
+    border-top: 4px solid var(--blue);
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 16px 38px rgba(48, 77, 111, 0.14);
+}
+
+.list-panel {
+    width: min(100%, 1080px);
+    padding: 38px 28px 28px;
+}
+
+.form-panel {
+    width: min(100%, 520px);
+    padding: 40px 26px 26px;
+}
+
+h1 {
+    margin: 0 0 22px;
+    color: #183c78;
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.list-panel h1 {
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--line);
+}
+
+.list-toolbar {
+    display: flex;
+    justify-content: flex-start;
+    margin: 0 0 18px;
+}
+
+.button {
+    display: inline-flex;
+    min-height: 40px;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    border-radius: 22px;
+    padding: 0 20px;
+    color: #fff;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 650;
+    text-decoration: none;
+    cursor: pointer;
+    transition: filter 140ms ease, transform 140ms ease;
+}
+
+.button:hover {
+    filter: brightness(1.05);
+    transform: translateY(-1px);
+}
+
+.button:focus-visible,
+.action-link:focus-visible,
+input:focus-visible {
+    outline: 3px solid rgba(40, 113, 220, 0.28);
+    outline-offset: 2px;
+}
+
+.button-primary {
+    background: linear-gradient(105deg, #4389ed, #2360ce);
+    box-shadow: 0 5px 13px rgba(35, 96, 206, 0.25);
+}
+
+.button-save {
+    background: var(--green);
+    box-shadow: 0 5px 12px rgba(57, 183, 121, 0.22);
+}
+
+.button-cancel {
+    background: #78889a;
+    box-shadow: 0 5px 12px rgba(65, 81, 101, 0.18);
+}
+
+.table-scroll {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 14px;
+}
+
+thead {
+    color: #fff;
+    background: linear-gradient(100deg, var(--blue-deep), var(--blue));
+}
+
+th {
+    padding: 13px 15px;
+    font-size: 13px;
+    font-weight: 650;
+    text-align: left;
+    white-space: nowrap;
+}
+
+th:first-child {
+    border-radius: 8px 0 0 8px;
+}
+
+th:last-child {
+    border-radius: 0 8px 8px 0;
+}
+
+td {
+    border-bottom: 1px solid #e8edf3;
+    padding: 14px 15px;
+    vertical-align: middle;
+}
+
+.empty-state {
+    padding: 28px 15px;
+    color: var(--muted);
+    text-align: center;
+}
+
+.row-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    white-space: nowrap;
+}
+
+.inline-form {
+    display: inline;
+    margin: 0;
+}
+
+.action-link {
+    border: 0;
+    padding: 2px 0;
+    background: none;
+    color: #2464c3;
+    font: inherit;
+    font-weight: 650;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.action-danger {
+    color: #bd3b43;
+}
+
+.course-form {
+    display: grid;
+    gap: 16px;
+}
+
+.form-field {
+    display: grid;
+    gap: 6px;
+}
+
+label {
+    color: var(--ink);
+    font-size: 13px;
+    font-weight: 550;
+}
+
+input:not([type="hidden"]) {
+    width: 100%;
+    min-height: 42px;
+    border: 1px solid #dfe7ef;
+    border-radius: 6px;
+    padding: 9px 11px;
+    background: #fbfdff;
+    color: var(--ink);
+    font: inherit;
+    font-size: 14px;
+}
+
+input::placeholder {
+    color: #929eac;
+}
+
+.form-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 2px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 24px 14px;
+    }
+
+    .list-panel,
+    .form-panel {
+        padding: 28px 18px 20px;
+    }
+
+    .list-panel {
+        padding-right: 14px;
+        padding-left: 14px;
+    }
+
+    .form-actions {
+        align-items: stretch;
+    }
+
+    .form-actions .button {
+        flex: 1;
+        padding: 0 12px;
+    }
+}
