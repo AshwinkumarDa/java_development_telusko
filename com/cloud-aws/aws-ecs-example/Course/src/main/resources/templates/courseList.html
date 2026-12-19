@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Course Management</title>
+    <link rel="stylesheet" th:href="@{/css/course.css}">
+</head>
+<body>
+<main class="panel list-panel">
+    <h1>Course Management</h1>
+
+    <div class="list-toolbar">
+        <a class="button button-primary" th:href="@{/showCourseForm}">Add New Course</a>
+    </div>
+
+    <div class="table-scroll">
+        <table>
+            <thead>
+            <tr>
+                <th scope="col">Course Name</th>
+                <th scope="col">Trainer</th>
+                <th scope="col">Duration</th>
+                <th scope="col">Fees</th>
+                <th scope="col">Action</th>
+            </tr>
+            </thead>
+            <tbody th:if="${#lists.isEmpty(courses)}">
+            <tr>
+                <td class="empty-state" colspan="5">No courses have been added yet.</td>
+            </tr>
+            </tbody>
+            <tbody th:unless="${#lists.isEmpty(courses)}">
+            <tr th:each="course : ${courses}">
+                <td th:text="${course.name}">Course name</td>
+                <td th:text="${course.trainerName}">Trainer name</td>
+                <td th:text="|${course.duration} hours|">Duration</td>
+                <td th:text="${course.fees}">Fees</td>
+                <td>
+                    <div class="row-actions">
+                        <a class="action-link" th:href="@{/updateCourseForm(id=${course.id})}">Edit</a>
+                        <form class="inline-form" th:action="@{/deleteCourse}" method="post"
+                              onsubmit="return confirm('Delete this course?');">
+                            <input type="hidden" name="id" th:value="${course.id}">
+                            <button class="action-link action-danger" type="submit">Delete</button>
+                        </form>
+                    </div>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+</main>
+</body>
+</html>
