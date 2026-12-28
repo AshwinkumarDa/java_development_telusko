@@ -1,0 +1,21 @@
+Linux is a free, open-source Unix-like operating system built around the Linux kernel, first released on September 17, 1991, by Linus Torvalds.
+Linux is distributed under the GNU General Public License (GPL), giving users freedom to run, study, modify, and share it.
+The kernel acts as the bridge between hardware and software, managing CPU scheduling, memory, processes, and I/O.
+A complete Linux system pairs the kernel with GNU tools, a shell, system libraries, daemons, and optional graphical interfaces.
+Because of GNU components, the Free Software Foundation recommends calling these systems GNU/Linux.
+Linux is both multi-user and multitasking, allowing many users and programs to run safely at the same time.
+There are thousands of distributions tailored for different needs, including Ubuntu, Debian, Fedora, Arch Linux, and Linux Mint.
+Enterprise and commercial variants include Red Hat Enterprise Linux, SUSE Linux Enterprise, and ChromeOS.
+Android uses a Linux-based kernel, making the wider Linux ecosystem the largest installed base of general-purpose operating systems.
+Linux dominates web infrastructure, powering over 96.4% of the top one million web servers.
+It also runs on all of the world's 500 fastest supercomputers, as well as mainframes and cloud clusters.
+Developers and DevOps teams rely on Linux for containers, CI/CD pipelines, networking, and headless servers.
+Its command-line shells (like Bash and Zsh) make automation through shell scripting fast and repeatable.
+Linux follows an "everything is a file" design philosophy for many resources, including device nodes exposed under /dev.
+Files are organized in a single inverted tree structure and support filesystems like ext4, XFS, and Btrfs.
+Package managers—such as apt, dnf, Flatpak, and Snap—handle installing, updating, and removing software cleanly.
+Bootloaders like GRUB start the system, followed by init systems such as systemd to launch background services.
+Desktop environments like GNOME and KDE provide familiar graphical workflows for everyday computing.
+Security features include permission models, SELinux, and rapid community-driven patching.
+Lightweight distros like MX Linux can breathe new life into older PCs and laptops.
+Common trade-offs include a steeper command-line learning curve, occasional missing proprietary drivers, and paid enterprise support tiers.

@@ -1,0 +1,28 @@
+sudo useradd ansible
+sudo passwd ansible
+sudo visudo
+
+add below line in section "Allow root to run any commands anywhere"
+ansible ALL=(ALL) NOPASSWD: ALL
+
+save it by pressing Control + O, press control + X to exit
+
+
+sudo vi /etc/ssh/sshd_config
+go to Insert mode by pressing i
+change below values to 'yes'
+
+comment `PasswordAuthentication` when we forgot password, don't comment now. 
+- PasswordAuthentication yes
+- PermitEmptyPasswords yes
+
+
+
+sudo service sshd restart
+
+restart sshd.service
+
+
+
+
+

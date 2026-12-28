@@ -1,0 +1,6 @@
+Welcome to TeluskoAI Linux training in TeluskoAI
+TeluskoAI provides DevOps and Cloud tutorials with TeluskoAI
+This line talks about Kubernets basics TeluskoAI
+This is new line addedUnderstanding grep is important for DevOps engineering
+telusko helps begineers and professionals
+Linux is all about pracitsing.You like or not Linux BSD is must for DevOps.This is new line added at the end.

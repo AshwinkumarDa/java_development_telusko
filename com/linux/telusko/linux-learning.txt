@@ -1,0 +1,6 @@
+this is new file
+created by Ashwinkumar
+created using vi command
+as part of learning Linux from Telusko youtube channel.
+this is new line added after created the file.
+this line does not gets saved - press escape,:, q+!.
